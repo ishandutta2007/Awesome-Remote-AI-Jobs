@@ -116,6 +116,7 @@ Essential guides, tools, and references to accelerate your remote AI/ML career s
 
 | Resource | Description | Access |
 | :--- | :--- | :--- |
+| [Aethel](https://aethel.pro/practice) 🎤 | Role-Based Interview Practice | Practice questions for data and ML, backend and other developer roles and levels; each answer gets an instant check that quotes your own words, with optional AI feedback. No account needed. | Free |
 | [ApplyArc](https://applyarc.com/) 📝 | STAR Method Behavioral Prep | Tailors behavioral interview answers and stories directly to specific job descriptions. | Paid |
 | [Final Round AI](https://www.finalroundai.com/) 🎙️ | AI Interview Copilot | Provides real-time suggestions, guidance, and live transcription during interview calls. | Paid |
 | [Google Interview Warmup](https://grow.google/certificates/interview-warmup/) 🗣️ | Voice-Based Interview Practice | Free conversational tool from Google to practice answering technical and general questions. | Free |
