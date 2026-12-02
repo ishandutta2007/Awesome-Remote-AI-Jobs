@@ -63,6 +63,7 @@ These top platforms frequently feature remote AI, Machine Learning, Deep Learnin
 
 | Name | Focus | Notes | Access |
 | :--- | :--- | :--- | :--- |
+| [AI Gig Scout](https://aigigscout.com/) 🔎 | AI Training & Evaluation Gigs | Free directory of open remote AI training and evaluation roles (Mercor, Micro1, Begun, AfterQuery, SME Careers, Sovrano) with pay and requirements; apply on the platform. Some links are referral links. | Free |
 | [AI Jobs](https://ai-jobs.net/) 🧠 | AI, ML & Data Science | Dedicated, high-signal niche job board for AI and ML practitioners. | Free |
 | [AI Trainer Jobs](https://aitrainer.jobs/) 🏷️ | RLHF & Data Annotation | Dedicated to AI model evaluation, prompt engineering, and training jobs. | Free |
 | [DeepLearning.ai Jobs](https://jobs.deeplearning.ai/) 🎓 | AI & Deep Learning | Curated job portal backed by Andrew Ng's DeepLearning.ai platform. | Free |
