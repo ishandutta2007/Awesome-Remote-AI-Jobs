@@ -63,6 +63,7 @@ These top platforms frequently feature remote AI, Machine Learning, Deep Learnin
 
 | Name | Focus | Notes | Access |
 | :--- | :--- | :--- | :--- |
+| [AI Global Work](https://aiglobalwork.com/) 🌍 | AI Training Jobs by Platform | Paid AI tutor, rater, evaluator and expert-review roles from Mercor, micro1, Alignerr, xAI, Scale AI and others, with each listing's stated pay and eligible countries. Some apply links are referral links. | Free |
 | [AI Jobs](https://ai-jobs.net/) 🧠 | AI, ML & Data Science | Dedicated, high-signal niche job board for AI and ML practitioners. | Free |
 | [AI Trainer Jobs](https://aitrainer.jobs/) 🏷️ | RLHF & Data Annotation | Dedicated to AI model evaluation, prompt engineering, and training jobs. | Free |
 | [DeepLearning.ai Jobs](https://jobs.deeplearning.ai/) 🎓 | AI & Deep Learning | Curated job portal backed by Andrew Ng's DeepLearning.ai platform. | Free |
