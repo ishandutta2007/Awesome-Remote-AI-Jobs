@@ -46,6 +46,7 @@ These top platforms frequently feature remote AI, Machine Learning, Deep Learnin
 
 | Name | Focus | Notes | Access |
 | :--- | :--- | :--- | :--- |
+| [CareerBoom](https://careerboom.ai) 🤖 | AI job search and applications | Searches jobs, tailors ATS resumes and cover letters, and applies with your approval. | Freemium |
 | [FlexJobs](https://www.flexjobs.com/) 💼 | Hand-screened Remote Roles | Vetted, scam-free listings for remote and flexible jobs. | Paid |
 | [Himalayas](https://himalayas.app/) 🏔️ | Remote Tech Jobs | Excellent UI and deep company culture and compensation insights. | Free |
 | [Hired](https://hired.com/) 🎯 | Tech Talent Marketplace | Companies apply directly to you; set your remote preferences. | Free |
