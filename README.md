@@ -64,6 +64,7 @@ These top platforms frequently feature remote AI, Machine Learning, Deep Learnin
 | Name | Focus | Notes | Access |
 | :--- | :--- | :--- | :--- |
 | [AI Jobs](https://ai-jobs.net/) 🧠 | AI, ML & Data Science | Dedicated, high-signal niche job board for AI and ML practitioners. | Free |
+| [AI Jobs Expert](https://aijobsexpert.com) 🎯 | AI Training & Evaluation | 2,350 remote AI training and evaluation roles across 9 platforms with published pay data and a free resume matcher. | Free |
 | [AI Trainer Jobs](https://aitrainer.jobs/) 🏷️ | RLHF & Data Annotation | Dedicated to AI model evaluation, prompt engineering, and training jobs. | Free |
 | [DeepLearning.ai Jobs](https://jobs.deeplearning.ai/) 🎓 | AI & Deep Learning | Curated job portal backed by Andrew Ng's DeepLearning.ai platform. | Free |
 | [Gridnaut Recruiting](https://gridnaut.site/jobs/) 🛰️ | AI Training, Evaluation & Domain Experts | Curated Mercor referral roles; 100% remote positions ($23–$180/hr). | Free |
