@@ -120,6 +120,7 @@ Essential guides, tools, and references to accelerate your remote AI/ML career s
 | [Final Round AI](https://www.finalroundai.com/) 🎙️ | AI Interview Copilot | Provides real-time suggestions, guidance, and live transcription during interview calls. | Paid |
 | [Google Interview Warmup](https://grow.google/certificates/interview-warmup/) 🗣️ | Voice-Based Interview Practice | Free conversational tool from Google to practice answering technical and general questions. | Free |
 | [Interviewing.io](https://interviewing.io/) 🎭 | Anonymous Technical Mock Interviews | Practice coding, system design, and ML interviews with senior FAANG engineers anonymously. | Free/Paid |
+| [InterviewWin](https://www.interviewwin.live/) 🎯 | Rehearse project explanations with AI prompts or use a peer scorecard to practise follow-up questions. | Free/Paid |
 | [Kaggle](https://www.kaggle.com/) 🏆 | Real-World ML Competitions | Build a standout public portfolio by solving competitive machine learning and data science tasks. | Free |
 | [LeetCode](https://leetcode.com/) 💻 | Coding & Algorithm Practice | Classic problem sets for coding assessments (data structures, algorithms, SQL). | Free/Paid |
 | [ML System Design](https://github.com/khangich/machine-learning-system-design) 📐 | Machine Learning System Design | Curated collection of battle-tested frameworks for large-scale ML design rounds. | Free |
