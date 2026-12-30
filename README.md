@@ -47,6 +47,7 @@ These top platforms frequently feature remote AI, Machine Learning, Deep Learnin
 | Name | Focus | Notes | Access |
 | :--- | :--- | :--- | :--- |
 | [FlexJobs](https://www.flexjobs.com/) 💼 | Hand-screened Remote Roles | Vetted, scam-free listings for remote and flexible jobs. | Paid |
+| [FreshRemoteRoles](https://freshremoteroles.com/remote-data-jobs) | Remote Data & AI Jobs | Jobs checked for fully remote work, directly from company career pages. | Free |
 | [Himalayas](https://himalayas.app/) 🏔️ | Remote Tech Jobs | Excellent UI and deep company culture and compensation insights. | Free |
 | [Hired](https://hired.com/) 🎯 | Tech Talent Marketplace | Companies apply directly to you; set your remote preferences. | Free |
 | [Jobspresso](https://jobspresso.co/) ☕ | Curated Tech & Remote Careers | Hand-picked remote tech, data science, and engineering roles. | Free |
